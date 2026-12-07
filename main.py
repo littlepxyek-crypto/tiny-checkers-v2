@@ -119,7 +119,7 @@ def ch(po,lg,pl):
  cd=[n for n in bn if n in lg]
  if not cd:return lg[0]
  if len(cd)==1:return cd[0]
- BG=(9000 if pl<120 else 5000 if pl<220 else 3000)*(2 if np<=10 else 1)
+ BG=(7000 if pl<120 else 4000 if pl<220 else 2500)*(2 if np<=10 else 1)
  ND=0;best=cd[0]
  try:
   for dp in range(2,40):
